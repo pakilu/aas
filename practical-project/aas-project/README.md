@@ -110,7 +110,10 @@ python src/evaluate.py --data-dir data/ember2018 --models models
 
 ## Use of AI Assistants and References
 
-* **AI assistance:** Complete this statement before submission with the actual tools and contributions. For example: an AI assistant helped review the split and evaluation code; the author ran the experiments, checked the outputs, and wrote the interpretation.
+* **AI assistance:** 
+
+AI assistance was used to review the project structure, identify implementation issues, improve the data-splitting protocol, and check reproducibility. The author selected the topic, ran the experiments, inspected the results, and wrote the final interpretation.
+
 * **References:** H. S. Anderson and P. Roth, *EMBER: An Open Dataset for Training Static PE Malware Machine Learning Models*, arXiv:1804.04637 (2018); K. Raff et al., *Malware Detection by Eating a Whole EXE*, 2018; LightGBM; scikit-learn; pandas; and matplotlib.
 
 ## License
