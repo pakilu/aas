@@ -1,0 +1,13 @@
+# Runtime versions tested with Python 3.12.10 (.venv312).
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+lightgbm==4.7.0
+matplotlib==3.11.2
+joblib==1.6.0
+tqdm==4.70.1
+# LIEF is used by EMBER only during optional vectorization and may need a
+# platform-specific compatible wheel.
+lief>=0.14,<1
+# 'ember' is only needed once, to vectorize the dataset (see scripts/download_data.py):
+#   pip install --no-deps git+https://github.com/elastic/ember.git
