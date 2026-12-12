@@ -10,4 +10,4 @@ tqdm==4.70.1
 # platform-specific compatible wheel.
 lief>=0.14,<1
 # 'ember' is only needed once, to vectorize the dataset (see scripts/download_data.py):
-#   pip install --no-deps git+https://github.com/elastic/ember.git
+#   pip install --no-deps git+https://github.com/elastic/ember.git@d97a0b523de02f3fe5ea6089d080abacab6ee931

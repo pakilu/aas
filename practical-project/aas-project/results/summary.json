@@ -1,0 +1,15 @@
+{
+  "best_model": "lgbm_AB",
+  "ms_per_sample_lgbm_AB": 0.012123993308517848,
+  "importance_by_group": {
+    "byte_histogram": 0.20529940621484544,
+    "byte_entropy_hist": 0.13920868259186228,
+    "strings": 0.1456035524010826,
+    "general_file_info": 0.016594939326784897,
+    "header_info": 0.144968299665649,
+    "section_info": 0.11358929430141021,
+    "imports": 0.1082139365820391,
+    "exports": 0.001997121802455317,
+    "data_directories": 0.12452476711387114
+  }
+}

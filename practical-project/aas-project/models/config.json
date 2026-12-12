@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "max_train": 200000,
+  "data_dir": "data\\ember2018",
+  "models": {
+    "logreg_AB": {
+      "set": "AB",
+      "thr": 0.7106889486312866,
+      "validation_fpr": 0.009777560498655585
+    },
+    "lgbm_A": {
+      "set": "A",
+      "thr": 0.4273139777388071,
+      "validation_fpr": 0.009777560498655585
+    },
+    "lgbm_B": {
+      "set": "B",
+      "thr": 0.42325839315554165,
+      "validation_fpr": 0.009777560498655585
+    },
+    "lgbm_AB": {
+      "set": "AB",
+      "thr": 0.43004249688585333,
+      "validation_fpr": 0.009777560498655585
+    }
+  }
+}

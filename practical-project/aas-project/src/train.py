@@ -44,7 +44,7 @@ def make_model(name, seed):
         return lgb.LGBMClassifier(n_estimators=1000, learning_rate=0.05, num_leaves=64,
                                   colsample_bytree=0.5, subsample=0.8, subsample_freq=1,
                                   random_state=seed, n_jobs=-1, verbose=-1)
-    return make_pipeline(StandardScaler(), LogisticRegression(max_iter=300, random_state=seed))
+    return make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000, random_state=seed))
 
 
 def main():

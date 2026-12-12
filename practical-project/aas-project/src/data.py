@@ -138,7 +138,10 @@ def load_splits(data_dir="data/ember2018", seed=42, max_train=200_000, log=print
                          sha256=df.sha256.values, month=df.month.values, avclass=df.avclass.values)
     counts = pd.DataFrame({
         k: {"n": len(v["y"]), "benign": int((v["y"] == 0).sum()), "malicious": int((v["y"] == 1).sum()),
-            "first_month": v["month"].min(), "last_month": v["month"].max()}
+            # pandas 3 may expose these values as ArrowStringArray, which has
+            # no .min()/.max(); Python's built-ins work across string arrays.
+            "first_month": min(map(str, v["month"])) if len(v["month"]) else None,
+            "last_month": max(map(str, v["month"])) if len(v["month"]) else None}
         for k, v in out.items()
     }).T
     return out, counts
